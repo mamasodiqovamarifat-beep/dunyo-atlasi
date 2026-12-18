@@ -1,0 +1,6 @@
+{
+  "name": "Dunyo Atlasi",
+  "description": "Geografiya fani uchun interaktiv dunyo xaritasi va ikki o'quvchi uchun bellashuv o'yinlari.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
